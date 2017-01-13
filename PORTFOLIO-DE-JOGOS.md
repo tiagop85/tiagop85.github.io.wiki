@@ -2,13 +2,13 @@
 # **PORTFOLIO DE JOGOS: [https://tiagop85.github.io/](https://tiagop85.github.io/)**
 ***
 
-#**LINK PARA O JOGO: [CAT ESCAPE](https://tiagop85.github.io/CatEscape)**
+#**LINK PARA O JOGO 1: [CAT ESCAPE](https://tiagop85.github.io/CatEscape)**
 **WIKI: [CAT ESCAPE](https://github.com/tiagop85/CatEscape/wiki/JOGO-1-%7C-CAT-ESCAPE)**
 
-#**LINK PARA O JOGO: [FLAPPY NYAN](https://tiagop85.github.io/FlappyNyan)**
+#**LINK PARA O JOGO 2: [FLAPPY NYAN](https://tiagop85.github.io/FlappyNyan)**
 **WIKI: [FLAPPY NYAN](https://github.com/tiagop85/FlappyNyan/wiki/JOGO-2-%7C-FLAPPY-NYAN)**
 
-#**LINK PARA O JOGO: [R17: O SOBREVIVENTE](https://tiagop85.github.io/R17)**
+#**LINK PARA O JOGO 3: [R17: O SOBREVIVENTE](https://tiagop85.github.io/R17)**
 **WIKI: [R17: O SOBREVIVENTE](https://github.com/tiagop85/R17/wiki/JOGO-3-%7C-R17:-O-SOBREVIVENTE)**
 
 ## DESENVOLVEDORES:
